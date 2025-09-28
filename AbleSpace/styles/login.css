@@ -1,0 +1,111 @@
+ body {
+      font-family: Arial, sans-serif;
+      background: #f0f6ff;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .modal {
+      background: #eaf3ff;
+      width: 360px;
+      padding: 30px;
+      border-radius: 12px;
+      position: relative;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .modal h2 {
+      margin: 0 0 20px;
+      color: #2466d3;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .modal input {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 16px;
+      border: none;
+      border-radius: 10px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+
+    .modal input:focus {
+      outline: 2px solid #2466d3;
+    }
+
+    .password-wrapper {
+      position: relative;
+    }
+
+    .password-wrapper input {
+      padding-right: 40px;
+    }
+
+    .toggle-password {
+      position: absolute;
+      top: 50%;
+      right: 12px;
+      transform: translateY(-50%);
+      cursor: pointer;
+      font-size: 16px;
+      color: #444;
+    }
+
+    .forgot {
+      display: block;
+      margin-bottom: 20px;
+      font-size: 14px;
+      color: #2466d3;
+      text-decoration: none;
+    }
+
+    .forgot:hover {
+      text-decoration: underline;
+    }
+
+    .btn {
+      width: 100%;
+      background: #2466d3;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      padding: 14px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #1e55b0;
+    }
+
+    .register {
+      margin-top: 15px;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .register a {
+      color: #2466d3;
+      text-decoration: none;
+    }
+
+    .register a:hover {
+      text-decoration: underline;
+    }
+
+    .close {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #163870;
+      cursor: pointer;
+    }

@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/img/favicon_logo.svg" sizes="16x16" type="image/x-icon">
+  <title>AbleSpace</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header class="site-header" id="header">
+  <section id="accessibility-toolbar">
+  <div class="toolbar-wrapper">
+    <nav class="toolbar-container">
+      <div class="toolbar-actions">
+        <button id="contrast" class="action-button">
+          <img class="action-button__icon" src="/icon/menu/contrast.svg" alt="Contrast Icon">
+          <span class="action-button__text">Зміна<br>контрасту</span>
+        </button>
+        <button class="action-button">
+          <img class="action-button__icon" src="/icon/menu/micro.svg" alt="Microphone Icon">
+          <span class="action-button__text">Голосовий<br>режим</span>
+        </button>
+        <button class="action-button">
+          <img class="action-button__icon" src="/icon/menu/keyboard.svg" alt="Keyboard Control Icon">
+          <span class="action-button__text">Керування<br>з клавіатури</span>
+        </button>
+        <button class="action-button">
+          <img class="action-button__icon" src="/icon/menu/hearing.svg" alt="Hearing Mode Icon">
+          <span class="action-button__text">Слуховий<br>режим</span>
+        </button>
+        <button class="action-button">
+          <img class="action-button__icon" src="/icon/menu/text_increase.svg" alt="Increase Text Icon">
+          <span class="action-button__text">Збільшити<br>текст</span>
+        </button>
+        <button class="action-button">
+          <img class="action-button__icon" src="/icon/menu/test_decrease.svg" alt="Decrease Text Icon">
+          <span class="action-button__text">Зменшити<br>текст</span>
+        </button>
+      </div>
+      <div class="toolbar-controls">
+        <button class="control-button">
+          <img class="control-button__icon" src="/icon/menu/reset.svg" alt="Reset Settings">
+        </button>
+        <button class="control-button">
+          <img class="control-button__icon" src="/icon/menu/close.svg" alt="Close Toolbar">
+        </button>
+      </div>
+    </nav>
+  </div>
+</section> 
+    <header class="site-header">
+  <div class="header-top">
+    <div class="container header-top-container">
+      <!--merged image-->
+      <a href="/pages/index.html" class="logo">
+        <img src="/img/logo.png" alt="Logo part">
+      </a>
+      <nav class="main-nav">
+        <a href="/pages/about.html">Про нас</a>
+        <a href="#promotions">Акції</a>
+        <a href="#" class="inclusivity-link">
+          <!--merged image-->
+          <div class="inclusivity-icon-wrapper">
+            <img src="/icon/header/settings_accessibility.svg" style="color: white;" alt="">
+          </div>
+          Інклюзивність
+        </a>
+      </nav>
+      <div class="lang-switcher">
+        <a href="#" class="lang-link active">УКР</a>
+        <a href="#" class="lang-link">ENG</a>
+      </div>
+    </div>
+  </div>
+  <div class="header-bottom">
+    <div class="container header-bottom-container">
+      <button class="catalog-button" href="/pages/catalog.html">Каталог</button>
+      <form class="search-form">
+        <img src="/icon/header/search.svg" alt="Search Icon" class="search-icon">
+        <input type="text" placeholder="Пошук">
+        <img src="/icon/header/microphone.svg" alt="Voice Search Icon" class="voice-search-icon">
+      </form>
+      <div class="user-actions">
+        <a href="/pages/profile.html" class="action-icon"><img src="/icon/header/profile.svg" alt="User Profile"></a>
+        <a href="#" class="action-icon notification-icon">
+          <img src="/icon/header/favorite-rounded.svg" alt="Favorites">
+          <span class="notification-badge">0</span>
+        </a>
+        <a href="#" class="action-icon notification-icon">
+          <img src="/icon/header/compare.svg" alt="Compare">
+          <span class="notification-badge">0</span>
+        </a>
+        <a href="#" class="action-icon notification-icon">
+          <img src="/icon/header/shopping-cart-outline-rounded.svg" alt="Shopping Cart">
+          <span class="notification-badge">0</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+<section id="hero" class="hero-section">
+  <!--merged image-->
+  <div class="hero-banner">
+    <div class="hero-bg"></div>
+    <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/I674_11999_2204_1796.svg" alt="Hero decoration" class="hero-deco-1">
+    <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/I674_11999_2204_1797.svg" alt="Hero decoration" class="hero-deco-2">
+    <div class="hero-content">
+      <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/I674_11999_2204_1798.svg" alt="Hero content image">
+    </div>
+  </div>
+  <div class="slider-dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+</section>
+<section id="categories" class="section categories-section">
+  <div class="container">
+    <h2 class="section-title">Групи товарів</h2>
+    <div class="categories-grid grid">
+      <a href="#" class="category-card">
+        <img src="/img/category/hearing-impairment.svg" alt="" class="category-icon">
+        <span class="category-name">Порушення слуху</span>
+      </a>
+      <a href="#" class="category-card">
+        <img src="/img/category/hearing-impairment.svg" alt="" class="category-icon">
+        <span class="category-name">Порушення зору</span>
+      </a>
+      <a href="#" class="category-card">
+        <img src="/img/category/services.svg" alt="" class="category-icon">
+        <span class="category-name">Когнітивні <br>особливості</span>
+      </a>
+      <a href="#" class="category-card">
+        <img src="/img/category/speech-impaired.svg" alt="" class="category-icon">
+        <span class="category-name">Комунікація</span>
+      </a>
+      <a href="#" class="category-card">
+        <img src="/img/category/wheelchair.svg" alt="" class="category-icon">
+        <span class="category-name">Мобільність</span>
+      </a>
+      <a href="#" class="category-card">
+        <img src="/img/category/noise-cancelling.svg" alt="" class="category-icon">
+        <span class="category-name">Ментальне здоров’я</span>
+      </a>
+      <a href="#" class="category-card">
+        <img src="/img/category/smartwatch.svg" alt="" class="category-icon">
+        <span class="category-name">Контроль здоров’я</span>
+      </a>
+      <a href="#" class="category-card">
+        <img src="/img/category/cutlery.svg" alt="" class="category-icon">
+        <span class="category-name">Самостійне харчування</span>
+      </a>
+      <a href="#" class="category-card">
+        <img src="/img/category/bathroom.svg" alt="" class="category-icon">
+        <span class="category-name">Ванна кімната</span>
+      </a>
+      <a href="#" class="category-card">
+        <img src="/img/category/computer-desktop.svg" alt="" class="category-icon">
+        <span class="category-name">Адаптивні технології<br>в роботі</span>
+      </a>
+      <a href="#" class="category-card">
+        <img src="/img/category/disabled.svg" alt="" class="category-icon">
+        <span class="category-name">Інклюзивний дім</span>
+      </a>
+      <a href="#" class="category-card">
+        <img src="/img/category/text-mining.svg" alt="" class="category-icon">
+        <span class="category-name">Навчання</span>
+      </a>
+      <a href="#" class="category-card">
+        <img src="/img/category/car.svg" alt="" class="category-icon">
+        <span class="category-name">Транспорт</span>
+      </a>
+      <a href="#" class="category-card">
+        <img src="/img/category/male-clothes.svg" alt="" class="category-icon">
+        <span class="category-name">Адаптивний одяг</span>
+      </a>
+    </div>
+  </div>
+</section>
+<section id="new-arrivals" class="section product-section">
+  <div class="container">
+    <h2 class="section-title">Новинки</h2>
+    <div class="product-grid grid">
+      <div class="product-card">
+        <!--merged image-->
+        <div class="product-image-wrapper">
+          <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/7e6459cf0e50fa1c1465ddb3bd59a1b8bdd2485c.png" alt="Цифровий слуховий апарат" class="product-image">
+          <button class="product-action-btn favorite-btn"><img src="/icon/uil_heart.svg" alt="Add to Favorites"></button>
+          <button class="product-action-btn compare-btn"><img src="/icon/fluent_scales-24-filled.svg" alt="Add to Compare"></button>
+        </div>
+        <div class="product-rating">
+          <span></span>
+          <span>4.5</span>
+        </div>
+        <h3 class="product-title">Цифровий слуховий апарат HearClear Pro S-200</h3>
+        <p class="product-status">Готово до відправки</p>
+        <div class="product-price">
+          <span class="current-price">460 грн</span>
+        </div>
+        <button class="add-to-cart-btn">Додати до кошика</button>
+      </div>
+      <div class="product-card">
+        <!--merged image-->
+        <div class="product-image-wrapper">
+          <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/7e6459cf0e50fa1c1465ddb3bd59a1b8bdd2485c.png" alt="Цифровий слуховий апарат" class="product-image">
+          <button class="product-action-btn favorite-btn"><img src="/icon/uil_heart.svg" alt="Add to Favorites"></button>
+          <button class="product-action-btn compare-btn"><img src="/icon/fluent_scales-24-filled.svg" alt="Add to Compare"></button>
+        </div>
+        <div class="product-rating">
+          <span></span>
+          <span>4.5</span>
+        </div>
+        <h3 class="product-title">Цифровий слуховий апарат HearClear Pro S-200</h3>
+        <p class="product-status">Готово до відправки</p>
+        <div class="product-price">
+          <span class="old-price">610 грн</span>
+          <span class="current-price">460 грн</span>
+        </div>
+        <button class="add-to-cart-btn">Додати до кошика</button>
+      </div>
+      <div class="product-card">
+        <!--merged image-->
+        <div class="product-image-wrapper">
+          <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/7e6459cf0e50fa1c1465ddb3bd59a1b8bdd2485c.png" alt="Цифровий слуховий апарат" class="product-image">
+          <button class="product-action-btn favorite-btn"><img src="/icon/uil_heart.svg" alt="Add to Favorites"></button>
+          <button class="product-action-btn compare-btn"><img src="/icon/fluent_scales-24-filled.svg" alt="Add to Compare"></button>
+        </div>
+        <div class="product-rating">
+          <span></span>
+          <span>4.5</span>
+        </div>
+        <h3 class="product-title">Цифровий слуховий апарат HearClear Pro S-200</h3>
+        <p class="product-status">Готово до відправки</p>
+        <div class="product-price">
+          <span class="current-price">460 грн</span>
+        </div>
+        <button class="add-to-cart-btn">Додати до кошика</button>
+      </div>
+      <div class="product-card">
+        <!--merged image-->
+        <div class="product-image-wrapper">
+          <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/7e6459cf0e50fa1c1465ddb3bd59a1b8bdd2485c.png" alt="Цифровий слуховий апарат" class="product-image">
+          <button class="product-action-btn favorite-btn"><img src="/icon/uil_heart.svg" alt="Add to Favorites"></button>
+          <button class="product-action-btn compare-btn"><img src="/icon/fluent_scales-24-filled.svg" alt="Add to Compare"></button>
+        </div>
+        <div class="product-rating">
+          <span></span>
+          <span>4.5</span>
+        </div>
+        <h3 class="product-title">Цифровий слуховий апарат HearClear Pro S-200</h3>
+        <p class="product-status">Готово до відправки</p>
+        <div class="product-price">
+          <span class="old-price">610 грн</span>
+          <span class="current-price">460 грн</span>
+        </div>
+        <button class="add-to-cart-btn">Додати до кошика</button>
+      </div>
+    </div>
+    <nav class="pagination">
+      <a href="#" class="page-arrow"><img src="/icon/arrow-back-ios-rounded.svg" style="rotate: 180deg;" alt="Previous"></a>
+      <a href="#" class="page-number active">1</a>
+      <a href="#" class="page-number">2</a>
+      <a href="#" class="page-number">3</a>
+      <a href="#" class="page-arrow"><img src="/icon/arrow-back-ios-rounded.svg" alt="Next"></a>
+    </nav>
+  </div>
+</section>
+<section id="promotions" class="section product-section">
+  <div class="container">
+    <h2 class="section-title">Акції</h2>
+    <div class="product-grid grid">
+      <div class="product-card">
+        <!--merged image-->
+        <div class="product-image-wrapper">
+          <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/7e6459cf0e50fa1c1465ddb3bd59a1b8bdd2485c.png" alt="Цифровий слуховий апарат" class="product-image">
+          <button class="product-action-btn favorite-btn"><img src="/icon/uil_heart.svg" alt="Add to Favorites"></button>
+          <button class="product-action-btn compare-btn"><img src="/icon/fluent_scales-24-filled.svg" alt="Add to Compare"></button>
+        </div>
+        <div class="product-rating">
+          <span></span>
+        </div>
+        <h3 class="product-title">Цифровий слуховий апарат HearClear Pro S-200</h3>
+        <p class="product-status">Готово до відправки</p>
+        <div class="product-price">
+          <span class="old-price">610 грн</span>
+          <span class="current-price">460 грн</span>
+        </div>
+        <button class="add-to-cart-btn">Додати до кошика</button>
+      </div>
+      <div class="product-card">
+        <!--merged image-->
+        <div class="product-image-wrapper">
+          <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/7e6459cf0e50fa1c1465ddb3bd59a1b8bdd2485c.png" alt="Цифровий слуховий апарат" class="product-image">
+          <button class="product-action-btn favorite-btn"><img src="/icon/uil_heart.svg" alt="Add to Favorites"></button>
+          <button class="product-action-btn compare-btn"><img src="/icon/fluent_scales-24-filled.svg" alt="Add to Compare"></button>
+        </div>
+        <div class="product-rating">
+          <span></span>
+          <span>4.5</span>
+        </div>
+        <h3 class="product-title">Цифровий слуховий апарат HearClear Pro S-200</h3>
+        <p class="product-status">Готово до відправки</p>
+        <div class="product-price">
+          <span class="old-price">610 грн</span>
+          <span class="current-price" style="color: #222222;">460 грн</span>
+        </div>
+        <button class="add-to-cart-btn">Додати до кошика</button>
+      </div>
+      <div class="product-card">
+        <!--merged image-->
+        <div class="product-image-wrapper">
+          <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/7e6459cf0e50fa1c1465ddb3bd59a1b8bdd2485c.png" alt="Цифровий слуховий апарат" class="product-image">
+          <button class="product-action-btn favorite-btn"><img src="/icon/uil_heart.svg" alt="Add to Favorites"></button>
+          <button class="product-action-btn compare-btn"><img src="/icon/fluent_scales-24-filled.svg" alt="Add to Compare"></button>
+        </div>
+        <div class="product-rating">
+          <span></span>
+          <span>4.5</span>
+        </div>
+        <h3 class="product-title">Цифровий слуховий апарат HearClear Pro S-200</h3>
+        <p class="product-status">Готово до відправки</p>
+        <div class="product-price">
+          <span class="old-price">610 грн</span>
+          <span class="current-price" style="color: #222222;">460 грн</span>
+        </div>
+        <button class="add-to-cart-btn">Додати до кошика</button>
+      </div>
+      <div class="product-card">
+        <!--merged image-->
+        <div class="product-image-wrapper">
+          <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/7e6459cf0e50fa1c1465ddb3bd59a1b8bdd2485c.png" alt="Цифровий слуховий апарат" class="product-image">
+          <button class="product-action-btn favorite-btn"><img src="/icon/uil_heart.svg" alt="Add to Favorites"></button>
+          <button class="product-action-btn compare-btn"><img src="/icon/fluent_scales-24-filled.svg" alt="Add to Compare"></button>
+        </div>
+        <div class="product-rating">
+          <span></span>
+          <span>4.5</span>
+        </div>
+        <h3 class="product-title">Цифровий слуховий апарат HearClear Pro S-200</h3>
+        <p class="product-status">Готово до відправки</p>
+        <div class="product-price">
+          <span class="old-price">610 грн</span>
+          <span class="current-price" style="color: #222222;">460 грн</span>
+        </div>
+        <button class="add-to-cart-btn">Додати до кошика</button>
+      </div>
+    </div>
+    <nav class="pagination">
+      <a href="#" class="page-arrow"><img src="/icon/arrow-back-ios-rounded.svg" style="rotate: 180deg;" alt="Previous"></a>
+      <a href="#" class="page-number active">1</a>
+      <a href="#" class="page-number">2</a>
+      <a href="#" class="page-number">3</a>
+      <a href="#" class="page-arrow"><img src="/icon/arrow-back-ios-rounded.svg" alt="Next"></a>
+    </nav>
+  </div>
+</section>
+<section id="blog" class="section blog-section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Блог</h2>
+      <a href="#" class="read-all-link">Читати усі статті</a>
+    </div>
+    <div class="blog-grid grid">
+      <article class="blog-card">
+        <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/447585d4207697ff8b48008b936838061430faa6.png" alt="Blog post image" class="blog-image">
+        <p class="blog-date">11.03.2025</p>
+        <h3 class="blog-title">Неінвазивна система мониторингу рівня глюкози в крові</h3>
+        <a href="#" class="read-more-link">
+          <span>Читати далі...</span>
+          <img src="/icon/maki_arrow.svg" alt="arrow">
+        </a>
+      </article>
+      <article class="blog-card">
+        <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/b1bdf4e286f5e543612dbc8b72d10d17e9c16eaf.png" alt="Blog post image" class="blog-image">
+        <p class="blog-date">24.02.2025</p>
+        <h3 class="blog-title">Як підібрати ортези на колінний суглоб?</h3>
+        <a href="#" class="read-more-link">
+          <span>Читати далі...</span>
+          <img src="/icon/maki_arrow.svg" alt="arrow">
+        </a>
+      </article>
+      <article class="blog-card">
+        <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/85b0e701d5ca09b3448cf66400ea8480dbcf8350.png" alt="Blog post image" class="blog-image">
+        <p class="blog-date">17.01.2025</p>
+        <h3 class="blog-title">Пролежні: що це, чому виникають і як лікувати?</h3>
+        <a href="#" class="read-more-link">
+          <span>Читати далі...</span>
+          <img src="/icon/maki_arrow.svg" alt="arrow">
+        </a>
+      </article>
+      <article class="blog-card">
+        <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/49acee077f4b6f26954b998b0bb7037b8b0fe97f.png" alt="Blog post image" class="blog-image">
+        <p class="blog-date">09.11.2024</p>
+        <h3 class="blog-title">Подушка від рефлюксу для вашого комфорту</h3>
+        <a href="#" class="read-more-link">
+          <span>Читати далі...</span>
+          <img src="/icon/maki_arrow.svg" alt="arrow">
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="testimonials" class="section testimonials-section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Відгуки клієнтів</h2>
+      <a href="#" class="read-all-link">Читати усі відгуки</a>
+    </div>
+    <div class="testimonials-grid grid">
+      <article class="testimonial-card">
+        <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/92e14b3f05002c7ea66e63d089a4605cb069bcef.png" alt="Client photo" class="testimonial-image">
+        <p class="testimonial-date">01.03.2025</p>
+        <div class="testimonial-rating">
+          <span></span>
+          <span>4.5</span>
+        </div>
+        <p class="testimonial-text">Текст відгуку ...................................</p>
+        <a href="#" class="read-more-link">
+          <span>Читати далі...</span>
+          <img src="/icon/maki_arrow.svg" alt="arrow">
+        </a>
+      </article>
+      <article class="testimonial-card">
+        <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/92e14b3f05002c7ea66e63d089a4605cb069bcef.png" alt="Client photo" class="testimonial-image">
+        <p class="testimonial-date">01.03.2025</p>
+        <div class="testimonial-rating">
+          <span></span>
+          <span>4.5</span>
+        </div>
+        <p class="testimonial-text">Текст відгуку ...................................</p>
+        <a href="#" class="read-more-link">
+          <span>Читати далі...</span>
+          <img src="/icon/maki_arrow.svg" alt="arrow">
+        </a>
+      </article>
+      <article class="testimonial-card">
+        <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/92e14b3f05002c7ea66e63d089a4605cb069bcef.png" alt="Client photo" class="testimonial-image">
+        <p class="testimonial-date">01.03.2025</p>
+        <div class="testimonial-rating">
+          <span></span>
+          <span>4.5</span>
+        </div>
+        <p class="testimonial-text">Текст відгуку ...................................</p>
+        <a href="#" class="read-more-link">
+          <span>Читати далі...</span>
+          <img src="/icon/maki_arrow.svg" alt="arrow">
+        </a>
+      </article>
+      <article class="testimonial-card">
+        <img src="/page/1d527a4f-5235-431f-9178-8566bc41ab33/images/92e14b3f05002c7ea66e63d089a4605cb069bcef.png" alt="Client photo" class="testimonial-image">
+        <p class="testimonial-date">01.03.2025</p>
+        <div class="testimonial-rating">
+          <span></span>
+          <span>4.5</span>
+        </div>
+        <p class="testimonial-text">Текст відгуку ...................................</p>
+        <a href="#" class="read-more-link">
+          <span>Читати далі...</span>
+          <img src="/icon/maki_arrow.svg" alt="arrow">
+        </a>
+      </article>
+    </div>
+    <button class="leave-review-btn">Залишити відгук</button>
+  </div>
+</section>
+<section id="partners" class="section partners-section">
+  <div class="container">
+    <h2 class="partners-title">Наші партнери</h2>
+    <div class="partners-logos">
+      <img src="/img/partners/medium_Instagram-публикация_1080x1080__пикс 1.svg" alt="Partner logo 1">
+      <img src="/img/partners/m202502134 1.svg" alt="Partner logo 2">
+      <img src="/img/partners/eye-able_logo 1.svg" alt="Partner logo 3">
+    </div>
+  </div>
+</section>
+<section id="faq" class="section faq-section">
+  <div class="container">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <p class="faq-subtitle">Як ми можемо вам допомогти?</p>
+    <form class="faq-search-form">
+      <img src="/icon/faq/search.svg" alt="Search Icon">
+      <input type="text" placeholder="Пошук">
+      <img src="/icon/faq/microphone.svg" alt="Voice Search Icon">
+    </form>
+    <div class="faq-accordion">
+      <div class="faq-item">
+        <span>Як повернути замовлення?</span>
+        <img src="/icon/arrow_down.svg" alt="toggle icon">
+      </div>
+      <div class="faq-item">
+        <span>Як оплатити замовлення?</span>
+        <img src="/icon/arrow_down.svg" alt="toggle icon">
+      </div>
+      <div class="faq-item">
+        <span>Як відслідковувати замовлення?</span>
+        <img src="/icon/arrow_down.svg" alt="toggle icon">
+      </div>
+    </div>
+    <div class="faq-actions">
+      <button class="faq-btn-secondary">Читати усі питання</button>
+      <button class="faq-btn-primary">Задати своє питання</button>
+    </div>
+  </div>
+</section>
+<section id="newsletter" class="section newsletter-section">
+  <div class="container newsletter-container">
+    <div class="newsletter-text">
+      <h2 class="newsletter-title">Підпишіться на розсилку</h2>
+      <p class="newsletter-subtitle">Будьте в курсе останніх новин</p>
+    </div>
+    <form class="newsletter-form">
+      <input type="email" placeholder="E-mail">
+      <button type="submit">Підписатись</button>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-col">
+        <!--merged image-->
+        <a href="#" class="logo-footer">
+          <img src="/img/logo.png" alt="Logo part">
+        </a>
+        <div class="footer-contacts">
+          <h4>Контакти</h4>
+          <p>вул. Вербова, буд. 8, Київ, 04073</p>
+          <p>(044)1234567</p>
+          <p>(050)1234567</p>
+          <p>AbleSpase@gmail.com</p>
+        </div>
+        <div class="social-links">
+          <a href="#"><img src="/img/footer/facebook.svg" alt="Facebook"></a>
+          <a href="#"><img src="/img/footer/instagram.svg" alt="Instagram"></a>
+        </div>
+        <div class="footer-schedule">
+          <h4>Графік роботи</h4>
+          <p>Пн-Пт 8.00-20.00</p>
+          <p>Сб-Нд 9.00-15.00</p>
+          <p>Прийом замовлень 24/7</p>
+          <p>Обробка замовлень в робочі часи</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-title">Каталог</h4>
+        <nav class="footer-nav">
+          <a href="#">Люди з порушенням слуху</a>
+          <a href="#">Люди з порушенням зору</a>
+          <a href="#">Люди з конгітивними особливостями</a>
+          <a href="#">Комунікація</a>
+          <a href="#">Мобільність/рухливість</a>
+          <a href="#">Ментальне здоров’я</a>
+          <a href="#">Девайси для контролю здоров’я</a>
+          <a href="#">Приладдя для їжи</a>
+          <a href="#">Девайси для ванної кімнати</a>
+          <a href="#">Адаптивні технології в роботі</a>
+          <a href="#">Інклюзивний дім</a>
+          <a href="#">Девайст для роботи та навчання</a>
+          <a href="#">Транспортна інклюзивність</a>
+          <a href="#">Адаптивний одяг</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-title">Про нас</h4>
+        <nav class="footer-nav">
+          <a href="#">Місія</a>
+          <a href="#">Блог</a>
+          <a href="#">Акції</a>
+          <a href="#">Контакти</a>
+          <a href="#">Оплата і доставка</a>
+        </nav>
+        <div class="payment-methods">
+          <h4 class="footer-title">Ми приймаємо</h4>
+          <div class="payment-icons">
+            <img src="/img/footer/Apple_Pay.svg" alt="Apple Pay">
+            <img src="/img/footer/Google_Pay.svg" alt="Google Pay">
+            <img src="/img/footer/mastercard.svg" alt="Mastercard">
+            <img src="/img/footer/visa.svg" alt="Visa">
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>AbleSpase - Магазин медичної техніки 2025</p>
+      <p>ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ “Т-М ТРЕЙД”<br>Код ЄДЗПОУ 12345678<br>Дата реєстрації: 01.01.2025</p>
+    </div>
+  </div>
+</footer>
+
+<div class="floating-actions">
+  <a href="" class="floating-btn back-to-top">
+    <img src="/icon/material-symbols_person-2-rounded.png" alt="Call us">
+  </a>
+  <a href="mailto:example@example.com" class="floating-btn write-us">
+    <img src="/icon/drafts-rounded.svg" alt="Write to us">
+  </a>
+  <a href="#top" class="floating-btn back-to-top">
+    <img src="/icon/arrow_up.svg" alt="Back to top" style="rotate: 270deg;">
+  </a>
+</div>
+<div class="cookie-consent" id="cookie-consent">
+  <div class="container cookie-container">
+    <p class="cookie-text">Ми використовуємо необхідні файли cookie для забезпечення роботи нашого сайту. З вашої згоди ми також можемо використовувати необов’язкові файли cookie для покращення взаємодії з користувачем, персоналізації вмісту та аналізу трафіку веб-сайту.</p>
+    <div class="cookie-actions">
+      <button class="cookie-btn-secondary">Ознайомитись</button>
+      <button class="cookie-btn-primary">Прийняти</button>
+    </div>
+  </div>
+</div>
+  
+
+<div class="login-box">
+    <span class="close-btn">&times;</span>
+    <h2>Вхід</h2>
+    
+    <input type="text" placeholder="E-mail або номер телефону" required>
+    
+    <div class="password-container">
+      <input type="password" id="password" placeholder="Пароль" required>
+      <span class="toggle-password" onclick="togglePassword()">👁️</span>
+    </div>
+    
+    <a href="#">Забули пароль?</a><br><br>
+    
+    <button class="login-btn">Увійти</button>
+    
+    <div class="register">
+      Немає облікового запису? <a href="#">Зареєструватись</a>
+    </div>
+  </div>
+
+<script src="script.js" defer></script>
+</body>
+</html>

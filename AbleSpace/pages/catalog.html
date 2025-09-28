@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Всі категорії</title>
+    <link rel="stylesheet" href="catalog.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="top-bar">
+        <div class="logo">LOGO</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Пошук">
+            <i class="fas fa-search"></i>
+        </div>
+        <div class="icons">
+            <a href="#"><i class="fas fa-user"></i></a>
+            <a href="#"><i class="fas fa-heart"></i></a>
+            <a href="#"><i class="fas fa-balance-scale"></i></a>
+            <a href="#"><i class="fas fa-shopping-cart"></i></a>
+        </div>
+    </div>
+    <nav class="menu">
+        <a href="#">Каталог</a>
+        <a href="#">Про нас</a>
+        <a href="#">Акції</a>
+        <span class="lang">УКР</span>
+        <span class="lang">ENG</span>
+    </nav>
+</header>
+
+<main>
+    <h1 class="page-title">Всі категорії</h1>
+    <section class="categories">
+        <div class="category-card" onclick="goToCategory('Порушення слуху')">Порушення слуху</div>
+        <div class="category-card" onclick="goToCategory('Порушення зору')">Порушення зору</div>
+        <div class="category-card" onclick="goToCategory('Мовленнєві особливості')">Мовленнєві особливості</div>
+        <div class="category-card" onclick="goToCategory('Комунікація')">Комунікація</div>
+        <div class="category-card" onclick="goToCategory('Мобільність')">Мобільність</div>
+        <div class="category-card" onclick="goToCategory('Ментальне здоров’я')">Ментальне здоров’я</div>
+        <div class="category-card" onclick="goToCategory('Контроль здоров’я')">Контроль здоров’я</div>
+        <div class="category-card" onclick="goToCategory('Сенсорні порушення')">Сенсорні порушення</div>
+        <div class="category-card" onclick="goToCategory('Вічна інвалідність')">Вічна інвалідність</div>
+        <div class="category-card" onclick="goToCategory('Адаптивні технології')">Адаптивні технології</div>
+        <div class="category-card" onclick="goToCategory('Інклюзивний дім')">Інклюзивний дім</div>
+        <div class="category-card" onclick="goToCategory('Навчання')">Навчання</div>
+        <div class="category-card" onclick="goToCategory('Транспорт')">Транспорт</div>
+        <div class="category-card" onclick="goToCategory('Адаптивний одяг')">Адаптивний одяг</div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-column">
+        <h3>Каталог</h3>
+        <p>Порушення слуху</p>
+        <p>Порушення зору</p>
+        <p>Мовленнєві особливості</p>
+    </div>
+    <div class="footer-column">
+        <h3>Про нас</h3>
+        <p>Місія</p>
+        <p>Контакти</p>
+    </div>
+    <div class="footer-column">
+        <h3>Контакти</h3>
+        <p>Телефон: +380 00 000 00 00</p>
+        <p>Email: info@site.com</p>
+    </div>
+</footer>
+
+<script>
+function goToCategory(name) {
+    window.location.href = `category.html?name=${encodeURIComponent(name)}`;
+}
+</script>
+
+</body>
+</html>
